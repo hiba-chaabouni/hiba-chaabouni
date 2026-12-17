@@ -39,6 +39,9 @@ Beyond the technical side, I enjoy working across different perspectives, unders
   <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel">
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat&logoColor=black" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat" alt="Power Query">
+  <img src="https://img.shields.io/badge/ETL-2E86AB?style=flat" alt="ETL">
 </p>
 
 #### Programming & Machine Learning
@@ -50,6 +53,13 @@ Beyond the technical side, I enjoy working across different perspectives, unders
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
   <img src="https://img.shields.io/badge/XGBoost-189E70?style=flat" alt="XGBoost">
   <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat" alt="LightGBM">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat&logo=gradio&logoColor=white" alt="Gradio">
+  <img src="https://img.shields.io/badge/R%20Markdown-276DC3?style=flat&logo=r&logoColor=white" alt="R Markdown">
+  <img src="https://img.shields.io/badge/Monte%20Carlo%20Simulation-6A1B9A?style=flat" alt="Monte Carlo Simulation">
 </p>
 
 #### Business Analysis & Product
@@ -60,6 +70,8 @@ Beyond the technical side, I enjoy working across different perspectives, unders
   <img src="https://img.shields.io/badge/Market%20Analysis-00897B?style=flat" alt="Market Analysis">
   <img src="https://img.shields.io/badge/Feature%20Prioritization-546E7A?style=flat" alt="Feature Prioritization">
   <img src="https://img.shields.io/badge/Data%20Visualization-2E86AB?style=flat" alt="Data Visualization">
+  <img src="https://img.shields.io/badge/Project%20Management-3949AB?style=flat" alt="Project Management">
+  <img src="https://img.shields.io/badge/Agile%20(Sprints)-00838F?style=flat" alt="Agile (Sprints)">
 </p>
 
 #### Databases & Technical Tools
@@ -69,4 +81,13 @@ Beyond the technical side, I enjoy working across different perspectives, unders
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman">
   <img src="https://img.shields.io/badge/Temenos%20Transact-T24-005A9C?style=flat" alt="Temenos Transact T24">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT">
+  <img src="https://img.shields.io/badge/Insomnia-4000BF?style=flat&logo=insomnia&logoColor=white" alt="Insomnia">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white" alt="JUnit">
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white" alt="Trello">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira">
 </p>
